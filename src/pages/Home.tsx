@@ -12,6 +12,7 @@ import { useLenis } from '../hooks/useLenis';
 import { useScrollState } from '../hooks/useScrollState';
 import { useHomeAnimations } from '../hooks/useRevealAnimations';
 import { scrollToTarget } from '../lib/scroll';
+import { SHOW_POLARIS_ENTRANCE } from '../lib/polarisEntrance';
 import { homeI18n } from '../i18n/home';
 
 const entryAvatars = [
@@ -54,7 +55,9 @@ export function Home() {
         links={[
           { href: '#home', label: t('home'), sectionId: 'home' },
           { href: 'team.html', label: t('team') },
-          { href: 'polaris.html', label: t('polaris') },
+          ...(SHOW_POLARIS_ENTRANCE
+            ? [{ href: 'polaris.html', label: t('polaris') }]
+            : []),
         ]}
         langLabel={langLabel}
         onToggleLang={handleToggleLang}
@@ -66,24 +69,26 @@ export function Home() {
       <main>
         <section id="home" className="hero">
           <div className="container">
-            <Button asChild className="polaris-banner reveal">
-              <a href="polaris.html">
-                <img
-                  className="polaris-banner-bg"
-                  src="https://webp.entropy.asia/public/polaris.png"
-                  alt=""
-                  aria-hidden="true"
-                  loading="eager"
-                  decoding="async"
-                  {...({ fetchpriority: 'high' } as Record<string, string>)}
-                />
-                <img className="polaris-banner-logo" src="assets/polaris27.svg" alt="polaris.27" />
-                <span className="polaris-banner-cta">
-                  {t('heroCta')}
-                  <ChevronRightIcon />
-                </span>
-              </a>
-            </Button>
+            {SHOW_POLARIS_ENTRANCE && (
+              <Button asChild className="polaris-banner reveal">
+                <a href="polaris.html">
+                  <img
+                    className="polaris-banner-bg"
+                    src="https://webp.entropy.asia/public/polaris.png"
+                    alt=""
+                    aria-hidden="true"
+                    loading="eager"
+                    decoding="async"
+                    {...({ fetchpriority: 'high' } as Record<string, string>)}
+                  />
+                  <img className="polaris-banner-logo" src="assets/polaris27.svg" alt="polaris.27" />
+                  <span className="polaris-banner-cta">
+                    {t('heroCta')}
+                    <ChevronRightIcon />
+                  </span>
+                </a>
+              </Button>
+            )}
             <div className="hero-entropy reveal">
               <img src="assets/entropy_logo.svg" alt="_entropy" />
             </div>
