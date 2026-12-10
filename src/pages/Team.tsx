@@ -12,6 +12,7 @@ import { useLenis } from '../hooks/useLenis';
 import { useScrollState } from '../hooks/useScrollState';
 import { useTeamAnimations } from '../hooks/useRevealAnimations';
 import { prefersReducedMotion, scrollToTarget } from '../lib/scroll';
+import { SHOW_POLARIS_ENTRANCE } from '../lib/polarisEntrance';
 import { teamI18n, type TeamI18nKey } from '../i18n/team';
 import teamJson from '../../public/team.json';
 
@@ -176,7 +177,9 @@ export function Team() {
         links={[
           { href: 'index.html#home', label: t('home') },
           { href: 'team.html', label: t('team'), sectionId: 'team' },
-          { href: 'polaris.html', label: t('polaris') },
+          ...(SHOW_POLARIS_ENTRANCE
+            ? [{ href: 'polaris.html', label: t('polaris') }]
+            : []),
         ]}
         langLabel={langLabel}
         onToggleLang={handleToggleLang}
