@@ -16,54 +16,6 @@ section { padding: clamp(60px, 8vh, 120px) 0; }
   display: flex;
   flex-direction: column;
 }
-.polaris-banner {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  height: clamp(84px, 7.1vw, 136px);
-  padding: 0 clamp(24px, 2.7vw, 52px) 0 clamp(20px, 2.2vw, 42px);
-  background: #000000;
-  border-radius: var(--radius);
-  overflow: hidden;
-  transition: transform var(--press-transition), opacity 180ms ease;
-}
-.polaris-banner-bg {
-  position: absolute;
-  left: 26.61%;
-  top: -110.12%;
-  width: 94.46%;
-  height: 419.64%;
-  object-fit: fill;
-  opacity: 0.75;
-  pointer-events: none;
-}
-.polaris-banner-logo {
-  position: relative;
-  height: clamp(40px, 3.55vw, 68px);
-  width: auto;
-}
-.polaris-banner-cta {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: clamp(4px, 0.3vw, 6px);
-  font-size: clamp(14px, 1.7vw, 32px);
-  font-weight: 400;
-  color: #FFFFFF;
-  white-space: nowrap;
-}
-.polaris-banner-cta svg {
-  height: clamp(14px, 1.25vw, 24px);
-  width: auto;
-  transition: transform 200ms var(--ease-out);
-  animation: cta-arrow-nudge 1.6s ease-in-out infinite;
-}
-@keyframes cta-arrow-nudge {
-  0%, 100% { transform: translateX(0); }
-  50% { transform: translateX(5px); }
-}
 .hero-entropy {
   margin-top: clamp(16px, 1.4vw, 27px);
   flex: 1;
@@ -227,18 +179,16 @@ section { padding: clamp(60px, 8vh, 120px) 0; }
   color: rgba(255,255,255,0.7);
 }
 
-:where(.polaris-banner, .team-entry, .join-card):active:not(:focus-visible) {
+:where(.team-entry, .join-card):active:not(:focus-visible) {
   transform: scale(0.97);
 }
 @media (hover: hover) and (pointer: fine) {
-  .polaris-banner:hover { transform: translateY(-2px); opacity: 0.92; }
-  .polaris-banner:hover .polaris-banner-cta svg { animation: none; transform: translateX(5px); }
   .team-entry:hover { border-color: var(--color-accent); opacity: 0.95; }
   .join-card:hover { transform: translateY(-2px); opacity: 0.96; }
   .footer-link:hover { color: var(--color-text); }
 }
 @media (prefers-reduced-motion: reduce) {
-  :where(.polaris-banner, .team-entry, .join-card) {
+  :where(.team-entry, .join-card) {
     transform: none !important;
   }
 }
@@ -253,10 +203,6 @@ section { padding: clamp(60px, 8vh, 120px) 0; }
     display: block;
   }
   .hero .container { display: block; flex: none; }
-  .polaris-banner { height: 76px; padding: 0 20px; }
-  .polaris-banner-logo { height: 36px; }
-  .polaris-banner-cta { font-size: 14px; }
-  .polaris-banner-cta svg { height: 14px; }
   .hero-entropy { flex: none; min-height: 0; aspect-ratio: 2 / 1; }
   .hero-entropy img { width: 62%; }
   .hero-title { font-size: clamp(24px, 7vw, 34px); }
