@@ -80,7 +80,7 @@ export function Polaris() {
             <div className="polaris-hero-card reveal">
               <img
                 className="polaris-hero-bg"
-                src="https://webp.entropy.asia/public/polaris.png"
+                src="https://entropy-eu.static.isla.fan/public/polaris.png"
                 alt=""
                 aria-hidden="true"
                 loading="eager"
@@ -177,7 +177,7 @@ export function Polaris() {
                   <div className="polaris-benefit-card">
                     <img
                       className="polaris-benefit-bg"
-                      src="https://webp.entropy.asia/public/hotel.png"
+                      src="https://entropy-eu.static.isla.fan/public/hotel.png"
                       alt=""
                       aria-hidden="true"
                       loading="lazy"
@@ -191,7 +191,7 @@ export function Polaris() {
                   <div className="polaris-benefit-card">
                     <img
                       className="polaris-benefit-bg"
-                      src="https://webp.entropy.asia/public/train.png"
+                      src="https://entropy-eu.static.isla.fan/public/train.png"
                       alt=""
                       aria-hidden="true"
                       loading="lazy"
@@ -205,7 +205,7 @@ export function Polaris() {
                   <div className="polaris-benefit-card">
                     <img
                       className="polaris-benefit-bg"
-                      src="https://webp.entropy.asia/public/food.png"
+                      src="https://entropy-eu.static.isla.fan/public/food.png"
                       alt=""
                       aria-hidden="true"
                       loading="lazy"

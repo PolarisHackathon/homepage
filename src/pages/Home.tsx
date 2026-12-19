@@ -66,24 +66,6 @@ export function Home() {
       <main>
         <section id="home" className="hero">
           <div className="container">
-            <Button asChild className="polaris-banner reveal">
-              <a href="polaris.html">
-                <img
-                  className="polaris-banner-bg"
-                  src="https://webp.entropy.asia/public/polaris.png"
-                  alt=""
-                  aria-hidden="true"
-                  loading="eager"
-                  decoding="async"
-                  {...({ fetchpriority: 'high' } as Record<string, string>)}
-                />
-                <img className="polaris-banner-logo" src="assets/polaris27.svg" alt="polaris.27" />
-                <span className="polaris-banner-cta">
-                  {t('heroCta')}
-                  <ChevronRightIcon />
-                </span>
-              </a>
-            </Button>
             <div className="hero-entropy reveal">
               <img src="assets/entropy_logo.svg" alt="_entropy" />
             </div>
@@ -152,9 +134,9 @@ export function Home() {
           <div className="container">
             <Button asChild className="join-card reveal">
               <a href="team.html#become-dreamer" id="joinCard" aria-label="加入我们">
-                <img src="https://webp.entropy.asia/public/join_bg.png" alt="" className="join-bg" loading="lazy" decoding="async" />
+                <img src="https://entropy-eu.static.isla.fan/public/join_bg.png" alt="" className="join-bg" loading="lazy" decoding="async" />
                 <img
-                  src="https://webp.entropy.asia/public/rocket.png"
+                  src="https://entropy-eu.static.isla.fan/public/rocket.png"
                   alt=""
                   className="join-rocket"
                   loading="lazy"
