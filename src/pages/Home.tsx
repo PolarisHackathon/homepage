@@ -5,7 +5,6 @@ import { ScrollTop } from '../components/ScrollTop';
 import { CookieConsent } from '../components/CookieConsent';
 import { Button } from '../components/Button';
 import { useToast } from '../components/Toast';
-import { ChevronRightIcon } from '../components/icons';
 import { useI18n } from '../hooks/useI18n';
 import { useTheme } from '../hooks/useTheme';
 import { useLenis } from '../hooks/useLenis';

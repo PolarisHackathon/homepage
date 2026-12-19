@@ -1,7 +1,6 @@
 export const homeI18n = {
   zh: {
     home: '首页', team: '团队', polaris: '极星黑客松',
-    heroCta: '了解此活动',
     entropy: '熵序', entropyBody: '一个由中学生组成，结合技术和艺术的多领域团队\n探索未知边界，寻找技术和人文的十字路口',
     tech: '技术', techTitleText: '涉足软件开发、品牌设计等',
     art: '艺术', artBodyText: '致力于探索艺术和技术的融合，团队拥有多位 Designer\n他们在背后构建和谐，巧妙的视觉秩序',
@@ -18,7 +17,6 @@ export const homeI18n = {
   },
   en: {
     home: 'Home', team: 'Team', polaris: 'Polaris',
-    heroCta: 'Learn more',
     entropy: 'What is _entropy?', entropyBody: '_entropy is a multi-disciplinary team of students combining technology and art\nExploring unknown boundaries, finding the intersection of tech and humanities',
     tech: 'Tech', techTitleText: 'focuses on software development, brand design, and more, with a coder-heavy team',
     art: 'Art', artBodyText: 'explores the fusion of art and technology, with many designers\nBuilding harmonious, subtle visual order behind the scenes',
