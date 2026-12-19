@@ -11,6 +11,7 @@ import { useLenis } from '../hooks/useLenis';
 import { useScrollState } from '../hooks/useScrollState';
 import { useHomeAnimations } from '../hooks/useRevealAnimations';
 import { scrollToTarget } from '../lib/scroll';
+import { SHOW_POLARIS_ENTRANCE } from '../lib/polarisEntrance';
 import { homeI18n } from '../i18n/home';
 
 const entryAvatars = [
@@ -53,7 +54,9 @@ export function Home() {
         links={[
           { href: '#home', label: t('home'), sectionId: 'home' },
           { href: 'team.html', label: t('team') },
-          { href: 'polaris.html', label: t('polaris') },
+          ...(SHOW_POLARIS_ENTRANCE
+            ? [{ href: 'polaris.html', label: t('polaris') }]
+            : []),
         ]}
         langLabel={langLabel}
         onToggleLang={handleToggleLang}
